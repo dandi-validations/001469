@@ -1,0 +1,231 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:35:48+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:35:48+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001469 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001469 --output ./derivatives bash './code/run.sh' '.' '001469' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001469/draft/dandiset.yaml?versionId=JTOlYbFHLT8m0XYIvhbViwrRZb6Wtjrz'"...
+2026-12-13T04:35:48+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001469 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1m4dmm2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1q8eyq3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1r591dv_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1ge179q_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-b1r1ax_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1b3ycaz_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1dltyky_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1gmi066_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1ac8h1a_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-188fkq5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1cftnlq_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1mol3hx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1iklfs5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-tlzx25_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-pe4y21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-xv7g7g_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-zf2qe2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-1shwbu6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-1a40bfk_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-12srl3z_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-1ej2y11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-15nqss_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-1t89062_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-6m5d4v_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-atcwbf_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-islug6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-9k2a9s_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-1yxo7fk_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-14sdvma_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-1dx5ghc_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-1hruc5z_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-4sn0nv_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-bxvxqh_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-feuc1s_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-17kxpn4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-kqlvuy_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-5sg86a_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-q8k7hx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-nzpsm8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-zzab4o_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-1006lvt_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-19rl79r_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-29wy76_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-lgfd80_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-1wo7ghn_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-1dlqbqq_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-pkaqoo_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-o6jxi1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-voa3w6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-2tzaex_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-15zduke_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-1pfv28z_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-125gds2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-aslpio_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-drihe2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-elludz_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-134g155_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-hy7otw_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-u2ccqm_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-nvg8om_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-f2g31r_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 61)
+Registered 61 of 61 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001469 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:35:56,519 [    INFO] Validating 61 files
+2026-12-13 04:36:09,076 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:09,544 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:09,574 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:09,663 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:09,669 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:09,897 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:09,962 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:09,965 [    INFO] [1/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-2tzaex_ecephys.nwb: 2 issues
+2026-12-13 04:36:09,994 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:10,177 [    INFO] [2/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-nvg8om_ecephys.nwb: 2 issues
+2026-12-13 04:36:10,194 [    INFO] [3/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-u2ccqm_ecephys.nwb: 2 issues
+2026-12-13 04:36:10,304 [    INFO] [4/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-hy7otw_ecephys.nwb: 2 issues
+2026-12-13 04:36:10,318 [    INFO] [5/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-elludz_ecephys.nwb: 2 issues
+2026-12-13 04:36:10,582 [    INFO] [6/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-134g155_ecephys.nwb: 2 issues
+2026-12-13 04:36:10,707 [    INFO] [7/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-125gds2_ecephys.nwb: 2 issues
+2026-12-13 04:36:10,780 [    INFO] [8/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-1pfv28z_ecephys.nwb: 2 issues
+2026-12-13 04:36:12,178 [    INFO] [9/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-f2g31r_ecephys.nwb: 2 issues
+2026-12-13 04:36:12,514 [    INFO] [10/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-aslpio_ecephys.nwb: 2 issues
+2026-12-13 04:36:12,918 [    INFO] [11/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-15zduke_ecephys.nwb: 2 issues
+2026-12-13 04:36:12,958 [    INFO] [12/61] sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-drihe2_ecephys.nwb: 2 issues
+2026-12-13 04:36:13,793 [    INFO] [13/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-voa3w6_ecephys.nwb: 1 issue
+2026-12-13 04:36:13,897 [    INFO] [14/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-1wo7ghn_ecephys.nwb: 1 issue
+2026-12-13 04:36:14,183 [    INFO] [15/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-lgfd80_ecephys.nwb: 1 issue
+2026-12-13 04:36:14,298 [    INFO] [16/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-1dlqbqq_ecephys.nwb: 1 issue
+2026-12-13 04:36:15,404 [    INFO] [17/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-19rl79r_ecephys.nwb: 1 issue
+2026-12-13 04:36:15,752 [    INFO] [18/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-o6jxi1_ecephys.nwb: 1 issue
+2026-12-13 04:36:15,792 [    INFO] [19/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-1006lvt_ecephys.nwb: 1 issue
+2026-12-13 04:36:16,254 [    INFO] [20/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-29wy76_ecephys.nwb: 1 issue
+2026-12-13 04:36:16,960 [    INFO] [21/61] sub-Chronic-Implant-3/sub-Chronic-Implant-3_obj-pkaqoo_ecephys.nwb: 1 issue
+2026-12-13 04:36:17,209 [    INFO] [22/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-17kxpn4_ecephys.nwb: 1 issue
+2026-12-13 04:36:17,314 [    INFO] [23/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-q8k7hx_ecephys.nwb: 1 issue
+2026-12-13 04:36:17,494 [    INFO] [24/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-kqlvuy_ecephys.nwb: 1 issue
+2026-12-13 04:36:18,299 [    INFO] [25/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-1yxo7fk_ecephys.nwb: 1 issue
+2026-12-13 04:36:18,705 [    INFO] [26/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-1hruc5z_ecephys.nwb: 1 issue
+2026-12-13 04:36:18,846 [    INFO] [27/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-feuc1s_ecephys.nwb: 1 issue
+2026-12-13 04:36:19,577 [    INFO] [28/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-14sdvma_ecephys.nwb: 1 issue
+2026-12-13 04:36:19,687 [    INFO] [29/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-bxvxqh_ecephys.nwb: 1 issue
+2026-12-13 04:36:20,196 [    INFO] [30/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-1dx5ghc_ecephys.nwb: 1 issue
+2026-12-13 04:36:20,935 [    INFO] [31/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-4sn0nv_ecephys.nwb: 1 issue
+2026-12-13 04:36:21,078 [    INFO] [32/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-nzpsm8_ecephys.nwb: 1 issue
+2026-12-13 04:36:21,193 [    INFO] [33/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-zzab4o_ecephys.nwb: 1 issue
+2026-12-13 04:36:21,397 [    INFO] [34/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-b1r1ax_ecephys.nwb: 2 issues
+2026-12-13 04:36:22,070 [    INFO] [35/61] sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-5sg86a_ecephys.nwb: 1 issue
+2026-12-13 04:36:22,568 [    INFO] [36/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1cftnlq_ecephys.nwb: 2 issues
+2026-12-13 04:36:22,817 [    INFO] [37/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1gmi066_ecephys.nwb: 2 issues
+2026-12-13 04:36:23,015 [    INFO] [38/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1ge179q_ecephys.nwb: 2 issues
+2026-12-13 04:36:23,903 [    INFO] [39/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-xv7g7g_ecephys.nwb: 2 issues
+2026-12-13 04:36:23,974 [    INFO] [40/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1dltyky_ecephys.nwb: 2 issues
+2026-12-13 04:36:24,389 [    INFO] [41/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-188fkq5_ecephys.nwb: 2 issues
+2026-12-13 04:36:24,444 [    INFO] [42/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1m4dmm2_ecephys.nwb: 2 issues
+2026-12-13 04:36:25,058 [    INFO] [43/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1r591dv_ecephys.nwb: 2 issues
+2026-12-13 04:36:25,680 [    INFO] [44/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1mol3hx_ecephys.nwb: 2 issues
+2026-12-13 04:36:25,796 [    INFO] [45/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-pe4y21_ecephys.nwb: 2 issues
+2026-12-13 04:36:26,133 [    INFO] [46/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-zf2qe2_ecephys.nwb: 2 issues
+2026-12-13 04:36:26,755 [    INFO] [47/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1b3ycaz_ecephys.nwb: 2 issues
+2026-12-13 04:36:27,166 [    INFO] [48/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-tlzx25_ecephys.nwb: 2 issues
+2026-12-13 04:36:27,453 [    INFO] [49/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1ac8h1a_ecephys.nwb: 2 issues
+2026-12-13 04:36:27,659 [    INFO] [50/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1iklfs5_ecephys.nwb: 2 issues
+2026-12-13 04:36:27,860 [    INFO] [51/61] sub-Chronic-Implant-1/sub-Chronic-Implant-1_obj-1q8eyq3_ecephys.nwb: 2 issues
+2026-12-13 04:36:29,014 [    INFO] [52/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-1shwbu6_ecephys.nwb: 1 issue
+2026-12-13 04:36:29,516 [    INFO] [53/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-12srl3z_ecephys.nwb: 1 issue
+2026-12-13 04:36:29,581 [    INFO] [54/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-15nqss_ecephys.nwb: 1 issue
+2026-12-13 04:36:29,879 [    INFO] [55/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-1a40bfk_ecephys.nwb: 1 issue
+2026-12-13 04:36:30,398 [    INFO] [56/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-atcwbf_ecephys.nwb: 1 issue
+2026-12-13 04:36:30,440 [    INFO] [57/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-9k2a9s_ecephys.nwb: 1 issue
+2026-12-13 04:36:30,627 [    INFO] [58/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-islug6_ecephys.nwb: 1 issue
+2026-12-13 04:36:30,920 [    INFO] [59/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-6m5d4v_ecephys.nwb: 1 issue
+2026-12-13 04:36:31,746 [    INFO] [60/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-1t89062_ecephys.nwb: 1 issue
+2026-12-13 04:36:32,263 [    INFO] [61/61] sub-Chronic-Implant-5/sub-Chronic-Implant-5_obj-1ej2y11_ecephys.nwb: 1 issue
+2026-12-13 04:36:33,485 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 151
+By severity:
+  WARNING: 90
+  INFO: 61
+By validator:
+  nwbinspector: 90
+  dandi: 61
+By standard:
+  N/A: 90
+  DANDI-LAYOUT: 61
+2026-12-13 04:36:33,485 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.35.53Z-4381.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 04:36:34,302 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.36.34Z-19189.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001469/001469/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001469/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:36:37+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001469 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001469 --output ./derivatives bash './code/run.sh' '.' '001469' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001469/draft/dandiset.yaml?versionId=JTOlYbFHLT8m0XYIvhbViwrRZb6Wtjrz'
+Log files location: ./logs/duct_
+Wall Clock Time: 48.863 sec
+Memory Peak Usage (RSS): 2.0 GB
+Memory Average Usage (RSS): 1.4 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 328.0 GB
+Memory Peak Percentage: 11.50%
+Memory Average Percentage: 7.61%
+CPU Peak Usage: 476.20%
+Average CPU Usage: 276.54%
+
